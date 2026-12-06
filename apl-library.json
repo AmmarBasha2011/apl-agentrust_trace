@@ -1,0 +1,20 @@
+{
+  "name": "agentrust_trace",
+  "package": "agentrust-trace",
+  "version": "1.0.0",
+  "title": "مكتبة agentrust_trace — مكتبة agentrust_trace للغة APL للغة APL",
+  "description": "مكتبة agentrust_trace للغة APL. كلمات عربية للغة APL تلف حزمة agentrust_trace.",
+  "entry": "agentrust_trace_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "agentrust-trace"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "agentrust_trace"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-agentrust_trace"
+}
